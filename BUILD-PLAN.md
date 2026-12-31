@@ -22,3 +22,24 @@
   defaulting to toe FSR; it's the studied configuration.
 - One ESP32 wired ankle→wrist vs two-board BLE — defaulting to BLE.
 - Print upstream geometry as-is first; redesign only after a wear test.
+
+## Strength upgrade path (decided Dec 30, 2026)
+
+One thumb only. Goal: more tip force WITHOUT a big gear ratio (no slow
+thumb). In order:
+
+1. **Fix the losses first (free).** Delivered force is what's lost on the
+   way: Bowden friction (keep bend radii large, PTFE liners), TPU body
+   flex eating the pull (rigid PETG segments + TPU hinge inserts, as the
+   upstream design does, instead of an all-flex print), and palm-mount
+   slip — the mount is the #1 bottleneck; more torque just slips it
+   sooner unless it's strapped properly.
+2. **Upgrade the servo class, not the gearing.** A high-voltage (7.4 V)
+   coreless/brushless servo gives ~5–10× the torque of an SG90 at equal
+   or better speed (e.g. ~25 kg·cm at ~0.08–0.10 s/60° vs SG90's
+   1.8 kg·cm at 0.12 s/60°). Needs a 7.4 V rail (2S LiPo or a BEC off
+   the power bank). ~$20–35. This is the main buy.
+3. **Shrink the spool.** Tendon force = torque / spool radius. The thumb
+   needs only ~35 mm of tendon travel, so run the smallest spool that
+   still covers travel across the servo's full sweep — free force,
+   no speed cost at the tip.

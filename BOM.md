@@ -7,7 +7,7 @@ if buying everything new; less with parts-bin stock.
 | Item | Notes | Est. |
 |---|---|---|
 | TPU filament, 95A | thumb body (upstream design: PLA rigid + TPU flex mix) | ~$25/spool |
-| 2× metal-gear micro servos | MG90S class; upstream used SG90 | ~$12/pack |
+| 2× metal-gear micro servos | MG90S class to start; upgrade path: 7.4 V HV servo ~25 kg·cm (see BUILD-PLAN strength path) | ~$12/pack; HV ~$20–35 |
 | Braided fishing line, 20–30 lb Spectra | tendons | ~$8 |
 | PTFE Bowden tube, 1–2 mm ID | tendon guides | ~$6 |
 
