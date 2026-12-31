@@ -43,3 +43,16 @@ thumb). In order:
    needs only ~35 mm of tendon travel, so run the smallest spool that
    still covers travel across the servo's full sweep — free force,
    no speed cost at the tip.
+
+## TODO — for Claude (Tarushv, Dec 30, 2026)
+
+1. **Firmware rewrite:** replace the upstream Pico code's EMG threshold
+   input with proportional toe-FSR control (right toe = flexion,
+   left toe = abduction). Keep the servo half (two servos, 20–160°
+   limits). Per BUILD-PLAN step 3: per-foot calibration + rest deadband.
+2. **Lego-style assembly instructions:** design a good-looking,
+   step-by-step instruction booklet (Lego manual style: numbered steps,
+   parts callouts per step, exploded views) for assembling the printed
+   parts + electronics. Source geometry: upstream STLs/SolidWorks in
+   `upstream-third-thumb-project/`; assembly reference: fingerPREVIEW.zip
+   and projectPhotos/.
