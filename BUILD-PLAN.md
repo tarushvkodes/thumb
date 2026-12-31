@@ -34,11 +34,11 @@ thumb). In order:
    upstream design does, instead of an all-flex print), and palm-mount
    slip — the mount is the #1 bottleneck; more torque just slips it
    sooner unless it's strapped properly.
-2. **Upgrade the servo class, not the gearing.** A high-voltage (7.4 V)
-   coreless/brushless servo gives ~5–10× the torque of an SG90 at equal
-   or better speed (e.g. ~25 kg·cm at ~0.08–0.10 s/60° vs SG90's
-   1.8 kg·cm at 0.12 s/60°). Needs a 7.4 V rail (2S LiPo or a BEC off
-   the power bank). ~$20–35. This is the main buy.
+2. **Upgrade the servo class, not the gearing.** ✅ DECIDED + spec'd in
+   the BOM (Dec 30, 2026): 7.4 V HV servos, target ≥15 kg·cm at
+   ≤0.10 s/60° (vs SG90's 1.8 kg·cm at 0.12 s/60°), on a 2S LiPo rail
+   with a 5 V BEC for the boards. Torque AND speed both rise with
+   voltage — this is the main buy.
 3. **Shrink the spool.** Tendon force = torque / spool radius. The thumb
    needs only ~35 mm of tendon travel, so run the smallest spool that
    still covers travel across the servo's full sweep — free force,
@@ -56,3 +56,13 @@ thumb). In order:
    parts + electronics. Source geometry: upstream STLs/SolidWorks in
    `upstream-third-thumb-project/`; assembly reference: fingerPREVIEW.zip
    and projectPhotos/.
+
+3. **Servo spool resize (design task, not a quick edit):** remodel the
+   upstream `servoWheel` at ~half its stock radius so tendon force
+   doubles, verifying the smaller spool still delivers ≥35 mm of tendon
+   travel across the servo's usable sweep. Source: SolidWorks in
+   `upstream-third-thumb-project/all3DModels/servoWheel/`.
+4. **Palm-mount strap redesign (design task):** the mount is the #1
+   strength bottleneck (it slips before anything else fails). Design a
+   wider, two-strap mount that locks against the palm heel so the HV
+   servo's torque reaches the object instead of rotating the mount.
