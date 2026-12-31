@@ -21,7 +21,7 @@ if buying everything new; less with parts-bin stock.
 ## Power + mounting
 | Item | Notes | Est. |
 |---|---|---|
-| 2S LiPo (7.4 V) + 5 V BEC | 7.4 V rail for the HV servos, BEC for the ESP32s (replaces the 5 V power-bank plan) | ~$18 |
+| 2× 2S LiPo 2,000 mAh (7.4 V) + 5 V BEC | DECIDED: swappable pair — one in use, one charged; 7.4 V rail for the HV servos, BEC for the ESP32s | ~$22 |
 | Small LiPo | foot unit | ~$8 |
 | Velcro straps + foam insoles | mount + FSR sandwich in shoes | ~$10 |
 | PETG print stock | palm mount, wrist band | on hand |

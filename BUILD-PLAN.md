@@ -66,3 +66,13 @@ thumb). In order:
    strength bottleneck (it slips before anything else fails). Design a
    wider, two-strap mount that locks against the palm heel so the HV
    servo's torque reaches the object instead of rotating the mount.
+
+## Power budget (decided Dec 30, 2026)
+
+- Pack: 2S LiPo 2,000 mAh (14.8 Wh), bought as a swappable pair.
+- Runtime estimates (unmeasured): ~4–8 h active use per pack; most of
+  a day intermittent — IF the firmware powers the servos down at rest
+  (see firmware TODO: rest deadband must also cut servo power, the
+  single biggest battery decision in the build). The ESP32s are minor
+  (~50–80 mA avg over BLE); the servos, especially holding torque,
+  dominate the budget.
